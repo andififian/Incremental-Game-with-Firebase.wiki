@@ -40,3 +40,16 @@ Game ini dibuat menggunakan unity game engine project 2D (Unity2D), dan mengguna
 | Platform | Android Mobile | 
 | Programming Language | C# |<br>
 
+# 3.	Technical Feature <br>
+## 3.1. Auto Collect Gold <br>
+Koin akan menambah sendiri dikarenakan sudah diatur dengan 10% perdetik pendapatan Gold. <br>
+### 3.1.1. Implementation 1 – Game Manager <br>
+Game manager yang telah di set akan mengerjakan fungsi auto-collect tiap detik. Dalam functionnya, sudah ada penghitung gold dan juga ada ditambahkan ke property total gold.<br>
+### 3.1.2 Selected Implementation<br>
+Karena hanya hanya ada 1 implement, maka gunakan yang pertama<br>
+## 3.2 Tap for Gold<br>
+Pemain melakukan tapping pada area coin/yang telah disediakan untuk mendapatkan gold<br>
+### 3.2.1 implementation 1 – Tap Area<br>
+Tap Area diberikan agar dapat responsive dalam melakukan clicking<br>
+### 3.2.2 Selected Implementation<br>
+Mengunakan tap area agar feels bermain semakin terasa<br>

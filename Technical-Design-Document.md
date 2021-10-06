@@ -53,3 +53,28 @@ Pemain melakukan tapping pada area coin/yang telah disediakan untuk mendapatkan 
 Tap Area diberikan agar dapat responsive dalam melakukan clicking<br>
 ### 3.2.2 Selected Implementation<br>
 Mengunakan tap area agar feels bermain semakin terasa<br>
+
+
+# 4.	Technical Design<br>
+## 4.1. Class Diagram<br>
+## 4.2. Activity Diagram<br>
+
+# 5.	Administrative Data<br>
+## 5.1. Database<br>
+| Item | Value | Note |
+| ------ | ------ | ------ |
+| Google Firebase | andififian@gmail.com | Akun yang digunakan untuk firebase | 
+| username | andi | Username untuk akun firebase |
+| Password | ifian | Password untuk akun Firebase |<br>
+
+
+# 6.	Reusable Codes<br>
+-	GameManager.cs -> digunakan untuk pengaturan button, upgrade
+-	AchievementController.cs -> mengatur popup tingkatan, menambah notifikasi, dan kelas tingkat achievement
+-	TapText.cs -> digunakan untukl mengatur text saat clicking coin (saya kucing) tengah
+-	ResourceController.cs -> digunakan untuk mengatur prefabs, info gold dan collect
+-	AnalysisManager.cs -> digunakan untuk analsia siapa saja pengunjung game. 
+
+## 6.1. Module<br>
+### 6.1.1. Description<br>
+Modul ini dibuat untuk menggambarkan penugasan game incremental yang telah saya buat.<br>

@@ -22,3 +22,21 @@ Pada Game ini akan diimplementasikan beberapa fitur. Yaitu: <br>
 | prog | java SDK | JDK & JRE 1.8.0_301-b09 |
 | prog | Firebase | - |<br>
 
+## 2.3	Engines & Middleware <br>
+Game ini dibuat menggunakan unity game engine project 2D (Unity2D), dan menggunakan Firebase sebagai database(Cloud storage). <br>
+
+## 2.4	File Format <br>
+| Type | Extension | Description |
+| ------ | ------ | ------ |
+| Asset | .png | Asset Sprite / Gambar | 
+| Code | .cs | Extensi C# |
+| Audio | .mp3 | Audio untuk suara bg dan clicking |<br>
+
+## 2.5. Technical Code <br>
+### 2.5.1 Technical Specification <br> 
+
+| Type | Description |
+| ------ | ------ |
+| Platform | Android Mobile | 
+| Programming Language | C# |<br>
+

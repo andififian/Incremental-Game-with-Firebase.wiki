@@ -1,4 +1,4 @@
-<a href="https://drive.google.com/file/d/19ZFa_mUqNHZwAzbW5fii4ExXk5VQHS4V/view?usp=sharing"> Download File TDD Disini! </a>
+<a href="https://drive.google.com/file/d/1F57I-kO-vivcWKO6ieIfUQyDoRiDshu7/view?usp=sharing"> Download File TDD buatan saya Disini! </a>
 # 1.	Introduction <br>
 Incremental Games adalah sebuah game casual yang dimana memiliki goals yaitu mengupgrade setiap resource yang ada untuk selalu memajukan progress-nya. Cara meningkatkan progressnya agar bisa ke level selanjutnya adalah dengan melakukan tap tap untuk mendapatkan gold atau upgrade agar mendapat gold otomatis. <br>
 Game ini cukup simple yang berisikan coin tengah (punya saya modifikasi menjadi gambar kucing), dan juga upgrade level yang bisa dimainkan oleh para player. <br>
@@ -56,8 +56,9 @@ Saya menggunakan tap area agar permainan lebih menarik, dan tidak terlalu monoto
 
 # 4.	Technical Design<br>
 ## 4.1. Class Diagram<br>
+[[https://github.com/andififian/Incremental-Game-with-Firebase/blob/setup-and-fire-analytics/mapfix.jpg]]
 ## 4.2. Activity Diagram<br>
-
+[[https://github.com/andififian/Incremental-Game-with-Firebase/blob/setup-and-fire-analytics/flow%20fix.PNG]]
 # 5.	Administrative Data<br>
 ## 5.1. Database<br>
 | Item | Value | Note |

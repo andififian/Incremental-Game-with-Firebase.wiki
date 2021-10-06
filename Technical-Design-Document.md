@@ -11,14 +11,14 @@ Pada Game ini akan diimplementasikan beberapa fitur. Yaitu: <br>
 -	Fitur penyimpanan local
 -	Fitur Penyimpanan berbasis Cloud
 
-2.	Technical Overview <br>
-2.1	Target System Requirements <br>
+# 2.	Technical Overview <br>
+## 2.1	Target System Requirements <br>
 -	Platform/OS: Android 4.1 API level 16
 -	RAM : 512MB
-2.2	Tools Used <br>
+## 2.2	Tools Used
 | Users | Tool | Use |
 | ------ | ------ | ------ |
 | prog | Unity | 2018.3.3f1 | 
 | prog | java SDK | JDK & JRE 1.8.0_301-b09 |
-| prog | Firebase | - |
+| prog | Firebase | - |<br>
 
